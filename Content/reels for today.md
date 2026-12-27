@@ -1,3 +1,0 @@
-- [ ] EDVERSITY Promotional package [video] [[https://pern-my.sharepoint.com/:v:/r/personal/b24f0395ai248_paf-iast_edu_pk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fb24f0395ai248%5Fpaf%2Diast%5Fedu%5Fpk%2FDocuments%2Fcontent%20creation%2Fedversity%5FEDITED%2Emp4&share=cQqMNMzEHlv9R6OOGADzIkctEgUDGTEfJbOnw3IuVmss0P7w%5Fw]]
-- [ ] llm explain reel [reference]  [[https://www.youtube.com/watch?app=desktop&v=wjZofJX0v4M]]
-- [ ] 
